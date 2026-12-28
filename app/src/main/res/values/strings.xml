@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Jarvis</string>
+    <string name="accessibility_service_label">Jarvis Assistant Control</string>
+    <string name="accessibility_service_description">Helps Jarvis press Send in WhatsApp and open the top non-ad YouTube video only when you trigger those voice commands.</string>
+    <string name="cd_settings_button">Open settings</string>
+    <string name="cd_back_button">Navigate back</string>
+    <string name="cd_mute_button">Toggle microphone mute</string>
+    <string name="cd_start_stop_button">Start or stop voice session</string>
+    <string name="cd_clear_chat_button">Clear chat history</string>
+    <string name="cd_toggle_api_key_visibility">Toggle API key visibility</string>
+    <string name="cd_delete_memory">Delete memory</string>
+    <string name="cd_clear_logs">Clear logs</string>
+    <string name="cd_orb_visual">Jarvis voice assistant 3D orb</string>
+    <string name="cd_send_message_button">Send text message</string>
+    <string name="cd_notifications_button">Notifications</string>
+</resources>

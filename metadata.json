@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis",
+  "description": "Gemini Live voice assistant with 3D claymorphism UI, device tools, memory diary, and accessibility automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
